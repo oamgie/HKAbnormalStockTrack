@@ -8,14 +8,14 @@ No database is required — all data is fetched and processed in memory.
 
 <!-- DAILY_ALERTS_START -->
 <details>
-<summary><strong>📊 Daily trading value alerts — 0 stocks (2026-12-24 vs 2026-12-23) · click to expand</strong></summary>
+<summary><strong>📊 Daily trading value alerts — 0 stocks (2026-12-28 vs 2026-12-24) · click to expand</strong></summary>
 
-> **Latest session:** 2026-12-24 · **Prior session:** 2026-12-23 · **Updated:** 2026-12-25 16:31:33 HKT  
+> **Latest session:** 2026-12-28 · **Prior session:** 2026-12-24 · **Updated:** 2026-12-28 19:59:03 HKT  
 > Filters: turnover change ≥ +20% or ≤ −20% · minimum turnover &gt; HKD 15,000,000
 
 *No stocks met the trading value anomaly criteria for the latest session.*
 
-[Download CSV report](reports/hk_volume_alerts_20261225.csv) · [Download XLSX report](reports/hk_volume_alerts_20261225.xlsx)
+[Download CSV report](reports/hk_volume_alerts_20261228.csv) · [Download XLSX report](reports/hk_volume_alerts_20261228.xlsx)
 
 </details>
 <!-- DAILY_ALERTS_END -->
